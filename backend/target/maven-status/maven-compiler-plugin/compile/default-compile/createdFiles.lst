@@ -1,0 +1,17 @@
+ma\parkwise\AdminResource.class
+ma\parkwise\VehicleResource$Vehicle.class
+ma\parkwise\ParkwiseApplication.class
+ma\parkwise\VehicleResource.class
+ma\parkwise\AnprResource.class
+ma\parkwise\Db.class
+ma\parkwise\ReservationResource.class
+ma\parkwise\Session.class
+ma\parkwise\ParkingResource.class
+ma\parkwise\Input.class
+ma\parkwise\AuthResource.class
+ma\parkwise\Passwords.class
+ma\parkwise\Booking.class
+ma\parkwise\SqlErrors.class
+ma\parkwise\Db$Work.class
+ma\parkwise\ApiException.class
+ma\parkwise\ApiFilters.class
